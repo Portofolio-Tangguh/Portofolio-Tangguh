@@ -2808,15 +2808,13 @@ Saya berkomitmen untuk terus berkembang menjadi pribadi yang disiplin, bertanggu
      JAVASCRIPT
 ========================================== -->
 
+
 <script>
-
     // MOBILE NAVIGATION
-
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
 
     menuToggle.addEventListener("click", function() {
-
         navLinks.classList.toggle("active");
 
         const icon = menuToggle.querySelector("i");
@@ -2826,103 +2824,72 @@ Saya berkomitmen untuk terus berkembang menjadi pribadi yang disiplin, bertanggu
         } else {
             icon.classList.replace("fa-xmark", "fa-bars");
         }
-
     });
 
 
     // CLOSE MENU WHEN CLICKED
-
     document.querySelectorAll(".nav-links a").forEach(link => {
-
         link.addEventListener("click", () => {
-
             navLinks.classList.remove("active");
 
             const icon = menuToggle.querySelector("i");
-
             icon.classList.replace("fa-xmark", "fa-bars");
-
         });
-
     });
 
 
     // AUTOMATIC COPYRIGHT YEAR
-
     document.getElementById("year").textContent =
         new Date().getFullYear();
 
 
     // SCROLL REVEAL ANIMATION
-
     const observer = new IntersectionObserver((entries) => {
-
         entries.forEach(entry => {
-
             if (entry.isIntersecting) {
-
                 entry.target.classList.add("active");
-
             }
-
         });
-
     }, {
-
         threshold: 0.12
-
     });
 
-
     document.querySelectorAll(".reveal").forEach(element => {
-
         observer.observe(element);
-
     });
 
 
     // ACTIVE NAVIGATION ON SCROLL
-
     const sections = document.querySelectorAll("section[id]");
 
-    window.addEventListener("scroll", () => {
-
+    function updateActiveNavigation() {
         let current = "";
 
         sections.forEach(section => {
-
             const sectionTop = section.offsetTop - 120;
 
             if (window.scrollY >= sectionTop) {
-
                 current = section.getAttribute("id");
-
             }
-
         });
 
         document.querySelectorAll(".nav-links a").forEach(link => {
-
             link.style.color = "";
 
             if (link.getAttribute("href") === "#" + current) {
-
-                link.style.color = "#ff8c32";
-
+                link.style.color = "#3b82f6";
             }
-
         });
+    }
 
-    });
+    window.addEventListener("scroll", updateActiveNavigation);
+    updateActiveNavigation();
 
 
     // CONSOLE MESSAGE
-
     console.log(
         "Welcome to My Mechanical Engineering Portfolio!"
     );
-
 </script>
-
 </body>
 </html>
