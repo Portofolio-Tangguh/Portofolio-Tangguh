@@ -1444,6 +1444,74 @@ nav {
     border-color: var(--primary);
 }
 
+
+/*==================================
+        testi
+        
+/* ==========================================
+   09. CERTIFICATE PROJECTS
+========================================== */
+
+.certificate-card {
+    overflow: hidden;
+}
+
+/* Certificate Image */
+
+.certificate-image {
+    height: 220px;
+    background: var(--surface-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.certificate-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Smooth Hover */
+
+.certificate-card:hover .certificate-image img {
+    transform: scale(1.04);
+}
+
+/* Certificate Content */
+
+.certificate-card .project-content {
+    padding: 25px;
+}
+
+.certificate-card .project-category {
+    color: var(--primary-light);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .certificate-image {
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .certificate-image {
+        height: 180px;
+    }
+
+}
+
+        
+
 /* ==========================================
    PROJECT IMAGE
 ========================================== */
@@ -2719,6 +2787,84 @@ Saya berkomitmen untuk terus berkembang menjadi pribadi yang disiplin, bertanggu
             </p>
 
         </div>
+
+    </div>
+
+</div>
+
+
+<!-- PROJECT 6: CERTIFICATE 1 -->
+<div class="project-card reveal certificate-card">
+
+    <div class="project-image certificate-image">
+        <img src="assets/images/sertif1.jpeg"
+             alt="Sertifikat 1"
+             loading="lazy">
+    </div>
+
+    <div class="project-content">
+
+        <span class="project-category">Certification</span>
+
+        <h3>Certificate 1</h3>
+
+        <p>
+            Dokumentasi sertifikat sebagai bentuk partisipasi
+            dalam kegiatan pengembangan pengetahuan, keterampilan,
+            serta pengalaman di bidang akademik maupun nonakademik.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- PROJECT 7: CERTIFICATE 2 -->
+<div class="project-card reveal certificate-card">
+
+    <div class="project-image certificate-image">
+        <img src="assets/images/sertif2.jpeg"
+             alt="Sertifikat 2"
+             loading="lazy">
+    </div>
+
+    <div class="project-content">
+
+        <span class="project-category">Certification</span>
+
+        <h3>Certificate 2</h3>
+
+        <p>
+            Bukti keikutsertaan dalam kegiatan yang mendukung
+            pengembangan kompetensi, wawasan, dan kemampuan
+            sebagai mahasiswa Teknik Mesin.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- PROJECT 8: CERTIFICATE 3 -->
+<div class="project-card reveal certificate-card">
+
+    <div class="project-image certificate-image">
+        <img src="assets/images/sertif3.jpeg"
+             alt="Sertifikat 3"
+             loading="lazy">
+    </div>
+
+    <div class="project-content">
+
+        <span class="project-category">Certification</span>
+
+        <h3>Certificate 3</h3>
+
+        <p>
+            Salah satu pencapaian dalam perjalanan pengembangan diri
+            melalui partisipasi dalam kegiatan yang memberikan
+            pengalaman dan pengetahuan baru.
+        </p>
 
     </div>
 
