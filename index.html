@@ -2127,6 +2127,19 @@ header {
     }
 }
 
+        /* ========== CERTIFICATES ========== */
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 25px;
+}
+
+/* Supaya navbar tidak sesak di layar sedang (tablet) */
+@media (min-width: 651px) and (max-width: 900px) {
+    .logo { font-size: 18px; }
+    .nav-links { gap: 2px; }
+    .nav-links a { padding: 8px 6px; }
+}
     </style>
 </head>
 
@@ -2149,6 +2162,7 @@ header {
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificates">Certificates</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -2550,6 +2564,47 @@ Saya berkomitmen untuk terus berkembang menjadi pribadi yang disiplin, bertanggu
 
     </div>
 
+</section>
+
+
+    <!-- ==========================================
+     CERTIFICATES
+========================================== -->
+<section class="section" id="certificates">
+    <div class="container">
+
+        <div class="section-title reveal">
+            <span>MY ACHIEVEMENTS</span>
+            <h2>My <span class="highlight">Certificates</span></h2>
+            <p>Sertifikat dari kegiatan dan pelatihan yang saya ikuti.</p>
+        </div>
+
+        <div class="certificate-grid">
+
+            <div class="project-card certificate-card reveal">
+                <div class="certificate-image">
+                    <img src="assets/images/sertifikat-1.jpg" alt="Sertifikat 1" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-category">2026</span>
+                    <h3>Nama Sertifikat 1</h3>
+                    <p>Penyelenggara dan keterangan singkat.</p>
+                </div>
+            </div>
+
+            <div class="project-card certificate-card reveal">
+                <div class="certificate-image">
+                    <img src="assets/images/sertifikat-2.jpg" alt="Sertifikat 2" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-category">2026</span>
+                    <h3>Nama Sertifikat 2</h3>
+                    <p>Penyelenggara dan keterangan singkat.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
 </section>
 
 
