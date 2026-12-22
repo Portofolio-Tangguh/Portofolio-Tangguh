@@ -2130,15 +2130,12 @@ header {
         /* ========== CERTIFICATES ========== */
 .certificate-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
 }
 
-/* Supaya navbar tidak sesak di layar sedang (tablet) */
-@media (min-width: 651px) and (max-width: 900px) {
-    .logo { font-size: 18px; }
-    .nav-links { gap: 2px; }
-    .nav-links a { padding: 8px 6px; }
+@media (max-width: 650px) {
+    .certificate-grid { grid-template-columns: 1fr; }
 }
     </style>
 </head>
@@ -2567,7 +2564,7 @@ Saya berkomitmen untuk terus berkembang menjadi pribadi yang disiplin, bertanggu
 </section>
 
 
-    <!-- ==========================================
+  <!-- ==========================================
      CERTIFICATES
 ========================================== -->
 <section class="section" id="certificates">
@@ -2599,6 +2596,28 @@ Saya berkomitmen untuk terus berkembang menjadi pribadi yang disiplin, bertanggu
                 <div class="project-content">
                     <span class="project-category">2026</span>
                     <h3>Nama Sertifikat 2</h3>
+                    <p>Penyelenggara dan keterangan singkat.</p>
+                </div>
+            </div>
+
+            <div class="project-card certificate-card reveal">
+                <div class="certificate-image">
+                    <img src="assets/images/sertifikat-3.jpg" alt="Sertifikat 3" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-category">2026</span>
+                    <h3>Nama Sertifikat 3</h3>
+                    <p>Penyelenggara dan keterangan singkat.</p>
+                </div>
+            </div>
+
+            <div class="project-card certificate-card reveal">
+                <div class="certificate-image">
+                    <img src="assets/images/sertifikat-4.jpg" alt="Sertifikat 4" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <span class="project-category">2026</span>
+                    <h3>Nama Sertifikat 4</h3>
                     <p>Penyelenggara dan keterangan singkat.</p>
                 </div>
             </div>
